@@ -1,0 +1,16 @@
+{
+  "rules": {
+    "ornaments": {
+      ".read": true,
+      ".write": true
+    },
+    "letters": {
+      ".read": true,
+      ".write": true
+    },
+    "star": {
+      ".read": true,
+      ".write": true
+    }
+  }
+}
